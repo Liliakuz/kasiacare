@@ -1,4 +1,4 @@
-<!-- v1.0.0 · KasiaCare · Public README · May 2026 · README_public_v100.md -->
+<!-- v1.0.1 · KasiaCare · Public README · December 2026 · README_public_v101.md -->
 
 # KasiaCare 💙
 
@@ -13,9 +13,9 @@
 
 ## The Dream
 
-KasiaCare began with one simple belief — that everyone deserves a care plan.
+KasiaCare began with one simple belief — that everyone deserves their own daily care plan.
 
-As we get older, face a disability, or navigate a health challenge, the people around us need to know what we need, when we need it, and how to help. Right now, millions of families are coordinating care through notebooks, text messages, and memory. Caregivers walk through the door with no idea what that person's day looks like. Critical information gets lost at every handoff.
+As we get older, face a disability, or navigate a health challenge, the people around us need to know what we need, when we need it, and how to help. Right now, millions of families are coordinating care through notebooks, text messages, and memory. Caregivers walk through the door with no idea what that person's day looks like. Critical information gets lost at every caregiver shift change.
 
 KasiaCare is being built to change that — one care plan at a time.
 
@@ -32,7 +32,7 @@ KasiaCare is being built to change that — one care plan at a time.
 
 ## What KasiaCare Does
 
-KasiaCare helps people **track, report, and maintain** their care plan.
+KasiaCare helps people **track, report, and maintain** their daily care plan.
 
 We do not recommend care, treatments, medications, or medical solutions. All care decisions are made by the caregiver, the person receiving care, their family, and or their medical team.
 
@@ -43,7 +43,7 @@ We do not recommend care, treatments, medications, or medical solutions. All car
 KasiaCare is currently in active development. A working demo is available at [kasiacare.com](https://kasiacare.com).
 
 The demo includes:
-- Seven care plan categories — Activities · Appointments · Meals · Med Reminders · Notes · Orders · Tasks
+- Eight care plan categories — Activities · Appointments · Meals · Dose Reminders · Notes · Orders · Tasks
 - Full care plan calendar
 - Six food-based Med Reminder slots
 - Today · This Week · This Month views
@@ -54,14 +54,6 @@ The demo includes:
 ## Try the Demo
 
 👉 [kasiacare.com/logon.html](https://kasiacare.com/logon.html)
-
----
-
-## Sign Up
-
-Sign up free as an Early Bird supporter — the one-time setup fee is waived for all early supporters.
-
-👉 [kasiacare.com/signup.html](https://kasiacare.com/signup.html)
 
 ---
 
@@ -83,4 +75,4 @@ Sign up free as an Early Bird supporter — the one-time setup fee is waived for
 
 *Built for Kasia. Built for every family like ours.* ♥
 
-**KasiaCare · kasiacare.com · © 2026 KasiaCare. All rights reserved.**
+**KasiaCare · kasiacare.com · © 2026 - 2027 KasiaCare. All rights reserved.**
