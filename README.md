@@ -1,6 +1,6 @@
 <!-- v1.0.1 · KasiaCare · Public README · December 2026 · README_public_v101.md -->
 
-# KasiaCare 💙
+# KasiaCare ❤️
 
 ### Care Plan Software for Individuals, Families, Caregivers & Care Teams
 
