@@ -2,7 +2,7 @@
 
 # KasiaCare ❤️
 
-### Care Plan Software for Individuals, Families, Caregivers & Care Teams
+### KasiaCare is a research and education project in progress to help create Care Plan Software for Individuals, Families, Caregivers & Care Teams
 
 ---
 
